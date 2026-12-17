@@ -15,7 +15,7 @@ export function RiskNote() {
   return (
     <Notice tone="warning" title="Risk">
       <p>
-        Rewards are held by a smart contract that has not been audited. Only lock amounts you can afford to lose.
+        Rewards are held by a smart contract that has not been audited. Rewards are in USDC, whose issuer can pause it or block addresses, which would stop payouts and refunds for affected addresses. Only lock amounts you can afford to lose.
         Nobody, including sqrDAO, can recover funds sent by mistake.
       </p>
     </Notice>
